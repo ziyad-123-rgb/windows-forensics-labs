@@ -29,3 +29,19 @@ The memory capture occurred after a reboot. Volatile traces from earlier activit
 ## Tools
 
 FTK Imager, The Sleuth Kit, Eric Zimmerman Tools, Timeline Explorer and Volatility 3.
+
+## Evidence volume and correlation
+
+| Metric | Recorded result |
+| --- | --- |
+| Memory capture | 2 GiB, after VM reboot |
+| Virtual disk | 60 GiB, six compressed E01 segments |
+| Image verification | FTK MD5/SHA-1 matched; no bad blocks reported |
+| Container integrity | SHA-256 hashes recorded for transferred files |
+| Correlated timeline | 43 milestones; 29,848 targeted artifact rows |
+| Volatility PsList | 79 valid process identities, 75 without an exit time |
+| Volatility PsScan | 106 distinct process identities |
+
+The process counts describe tool results, not confirmed malicious processes. Findings are based on corroboration, not an individual indicator.
+
+[Return to project overview](../README.md)

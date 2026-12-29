@@ -29,3 +29,18 @@ Autopsy result counts describe artifacts rather than unique user actions. Carved
 ## Tools
 
 Autopsy, PhotoRec Carver, The Sleuth Kit and NTFS artifact analysis tools.
+
+## Autopsy and recovery results
+
+| Result category | Reported count |
+| --- | ---: |
+| Run Programs artifacts | 869 |
+| Recent document artifacts | 21 |
+| USB traces | 13 |
+| Web history entries | 9 |
+| Extension mismatches | 203 |
+| Carved objects | 493 |
+
+The carving output included 474 DLL, 18 TXT and one XML object. These are signature-based records, not necessarily intact or distinct files. Artifact counts should not be interpreted as unique user actions.
+
+[Return to project overview](../README.md)
