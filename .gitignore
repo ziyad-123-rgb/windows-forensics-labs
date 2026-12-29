@@ -1,0 +1,23 @@
+# Raw forensic evidence and private reports
+*.E0*
+*.e0*
+*.raw
+*.dd
+*.img
+*.mem
+*.dmp
+*.vmem
+*.vmdk
+*.evtx
+*.pcap
+*.pcapng
+*.csv
+*.zip
+*.7z
+*.pdf
+*.docx
+/evidence/
+/private/
+/reports/
+/screenshots/
+.env
