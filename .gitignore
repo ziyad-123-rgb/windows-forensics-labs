@@ -19,7 +19,7 @@
 /evidence/
 /private/
 /reports/
-/screenshots/
+/screenshots/*
 .env
 
 # Only this reviewed portfolio summary may be published
@@ -28,3 +28,15 @@
 # Reviewed anonymized report editions only
 !/publication/Lab-01-Report-Public.pdf
 !/publication/Lab-02-Report-Public.pdf
+
+# Reviewed screenshots from original lab archives
+!/screenshots/README.md
+!/screenshots/lab01-memory-acquisition.png
+!/screenshots/lab01-mft-inspection.png
+!/screenshots/lab01-si-fn-timestamps.jpg
+!/screenshots/lab01-memory-processes.jpg
+!/screenshots/lab01-correlated-timeline.jpg
+!/screenshots/lab02-autopsy-timeline.png
+!/screenshots/lab02-ntfs-timestamp-comparison.png
+!/screenshots/lab02-ntfs-file-recovery.png
+!/screenshots/lab02-alternate-data-streams.png

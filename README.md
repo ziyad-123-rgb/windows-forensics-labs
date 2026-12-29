@@ -71,6 +71,14 @@ flowchart LR
 | Deleted-file recovery | Two separate tools recovered a selected file with matching hashes |
 | File carving | Recovered an XML object; original filename and time metadata remained unconfirmed |
 
+## Selected investigation screenshots
+
+| Lab 01 - Correlated Windows artifacts | Lab 02 - Autopsy timeline |
+| --- | --- |
+| [![Correlated forensic timeline](screenshots/lab01-correlated-timeline.jpg)](screenshots/lab01-correlated-timeline.jpg) | [![Autopsy daily timeline](screenshots/lab02-autopsy-timeline.png)](screenshots/lab02-autopsy-timeline.png) |
+
+[View the full gallery of nine original investigation screenshots](screenshots/README.md). Each capture is linked to the original report figure and accompanied by an evidence-based interpretation.
+
 ## Technical toolset
 
 | Acquisition & integrity | Memory | Disk & artifacts |

@@ -45,3 +45,5 @@ FTK Imager, The Sleuth Kit, Eric Zimmerman Tools, Timeline Explorer and Volatili
 The process counts describe tool results, not confirmed malicious processes. Findings are based on corroboration, not an individual indicator.
 
 [Return to project overview](../README.md)
+
+[View the five original Lab 01 screenshots](../screenshots/README.md#lab-01---acquisition-and-forensic-correlation).

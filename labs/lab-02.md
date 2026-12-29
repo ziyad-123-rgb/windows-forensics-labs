@@ -44,3 +44,5 @@ Autopsy, PhotoRec Carver, The Sleuth Kit and NTFS artifact analysis tools.
 The carving output included 474 DLL, 18 TXT and one XML object. These are signature-based records, not necessarily intact or distinct files. Artifact counts should not be interpreted as unique user actions.
 
 [Return to project overview](../README.md)
+
+[View the four original Lab 02 screenshots](../screenshots/README.md#lab-02---advanced-disk-forensics).
