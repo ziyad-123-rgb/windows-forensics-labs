@@ -30,6 +30,10 @@ Numbers are taken from the completed lab reports, not estimated. The timeline co
 | **Lab 01** — Acquisition & forensic investigation | FTK Imager, Volatility 3, Windows logs and registry, NTFS metadata, artifact correlation | [Read the investigation](labs/lab-01.md) |
 | **Lab 02** — Advanced disk analysis | Autopsy, Sleuth Kit, file recovery, file carving, NTFS SI/FN timestamps | [Read the investigation](labs/lab-02.md) |
 
+## Portfolio report
+
+[View the two-page PDF case study](publication/Windows-Forensics-Portfolio.pdf) - a concise, shareable summary of both investigations, with evidence-based findings and limitations.
+
 ## Investigation workflow
 
 ```mermaid

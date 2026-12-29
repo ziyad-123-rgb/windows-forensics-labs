@@ -21,3 +21,6 @@
 /reports/
 /screenshots/
 .env
+
+# Only this reviewed portfolio summary may be published
+!/publication/Windows-Forensics-Portfolio.pdf
