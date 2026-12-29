@@ -34,6 +34,15 @@ Numbers are taken from the completed lab reports, not estimated. The timeline co
 
 [View the two-page PDF case study](publication/Windows-Forensics-Portfolio.pdf) - a concise, shareable summary of both investigations, with evidence-based findings and limitations.
 
+## Detailed academic reports (French)
+
+| Report | Public edition |
+| --- | --- |
+| Lab 01 - Evidence acquisition and forensic investigation | [Read the anonymized report (PDF)](publication/Lab-01-Report-Public.pdf) |
+| Lab 02 - Advanced disk forensics | [Read the anonymized report (PDF)](publication/Lab-02-Report-Public.pdf) |
+
+These editions are adapted from the original academic reports. Text, tables and figure captions are retained; identifying details and original screenshots have been removed. Original pagination was recalculated. Raw evidence and private annexes remain excluded.
+
 ## Investigation workflow
 
 ```mermaid
